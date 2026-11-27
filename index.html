@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjamín Díaz | Diseñador & Desarrollador Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <!-- Cabecera HUD Minimalista -->
+  <header class="hud-header">
+    <div class="container header-content">
+      <div class="brand">
+        <span class="sys-tag">[SYS.DEV]</span>
+        <h1>Benjamín Díaz</h1>
+      </div>
+      <nav class="hud-nav">
+        <a href="#perfil">01. Perfil</a>
+        <a href="#stack">02. Stack</a>
+        <a href="#proyectos">03. Proyectos</a>
+        <a href="#contacto">04. Contacto</a>
+      </nav>
+      <div class="status-badge">
+        <span class="pulse-dot"></span>
+        <span>Disponible</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Módulo 01: Perfil / Core -->
+    <section id="perfil" class="sys-panel hero-panel">
+      <div class="panel-header">
+        <span class="panel-id">MÓDULO 01 // NÚCLEO PROFESIONAL</span>
+        <span class="panel-line"></span>
+      </div>
+      <div class="hero-body">
+        <p class="role-subtitle">Diseñador y Desarrollador Web — Duoc UC</p>
+        <h2 class="hero-title">Interfaces compactas, intuitivas y arquitecturas web orientadas a resultados.</h2>
+        <p class="hero-desc">
+          Especializado en diseño UI/UX, desarrollo Front-End e implementación en WordPress a medida. 
+          Complemento mi enfoque visual con conocimientos en desarrollo Full Stack y fundamentos de ciberseguridad para construir productos web sólidos, seguros y funcionales.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Explorar Despliegues</a>
+          <button id="copy-email-btn" class="btn btn-outline" data-email="tu.correo@ejemplo.com">
+            Copiar Correo
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulo 02: Stack & Capacidades -->
+    <section id="stack" class="sys-panel">
+      <div class="panel-header">
+        <span class="panel-id">MÓDULO 02 // CAPACIDADES TÉCNICAS</span>
+        <span class="panel-line"></span>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <div class="card-top">
+            <span class="category-code">UI / FRONT-END</span>
+          </div>
+          <h3>Diseño e Interfaz</h3>
+          <p>Maquetación responsiva, sistemas de diseño limpios e interactividad nativa.</p>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript (ES6+)</span>
+            <span>UI/UX</span>
+            <span>Wireframing</span>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <div class="card-top">
+            <span class="category-code">BACK-END / CMS</span>
+          </div>
+          <h3>Desarrollo & Datos</h3>
+          <p>Lógica de servidor, sitios administrables y modelado de bases de datos.</p>
+          <div class="tags">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>WordPress</span>
+            <span>PostgreSQL</span>
+            <span>Java / Node.js</span>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <div class="card-top">
+            <span class="category-code">INFRA / SEGURIDAD</span>
+          </div>
+          <h3>Flujo & Buenas Prácticas</h3>
+          <p>Control de versiones, despliegue y criterios base de seguridad web.</p>
+          <div class="tags">
+            <span>Git / GitHub</span>
+            <span>Ciberseguridad Base</span>
+            <span>Optimización Web</span>
+            <span>SEO Técnico</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulo 03: Proyectos -->
+    <section id="proyectos" class="sys-panel">
+      <div class="panel-header">
+        <span class="panel-id">MÓDULO 03 // DESPLIEGUES & PROYECTOS</span>
+        <span class="panel-line"></span>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="webapp">Aplicaciones Web</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX & CMS</button>
+      </div>
+
+      <div class="projects-grid" id="projects-container">
+        <!-- Proyecto 1: ApplyPilot -->
+        <article class="project-card" data-category="webapp" data-project="applypilot">
+          <div class="scan-line"></div>
+          <div class="project-meta">
+            <span class="project-type">WEB APP / AUTOMATIZACIÓN</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>ApplyPilot</h3>
+          <p>Sistema semiautomatizado de búsqueda laboral con análisis de CV en PDF e interfaz interactiva de nodos para visualizar compatibilidad de ofertas.</p>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>Node.js</span>
+          </div>
+          <button class="btn-detail" data-id="applypilot">Inspeccionar Sistema →</button>
+        </article>
+
+        <!-- Proyecto 2: B2BMatch -->
+        <article class="project-card" data-category="webapp" data-project="b2bmatch">
+          <div class="scan-line"></div>
+          <div class="project-meta">
+            <span class="project-type">PLATAFORMA B2B</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>B2BMatch</h3>
+          <p>Plataforma colaborativa de vinculación empresarial. Desarrollo integral de interfaz Front-End e integración con base de datos en la nube.</p>
+          <div class="tags">
+            <span>Front-End</span>
+            <span>UI Design</span>
+            <span>PostgreSQL</span>
+            <span>Git</span>
+          </div>
+          <button class="btn-detail" data-id="b2bmatch">Inspeccionar Sistema →</button>
+        </article>
+
+        <!-- Proyecto 3: Simulador Genshin -->
+        <article class="project-card" data-category="webapp" data-project="genshin-sim">
+          <div class="scan-line"></div>
+          <div class="project-meta">
+            <span class="project-type">HERRAMIENTA DE CÁLCULO</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Simulador de Builds & Daño</h3>
+          <p>Aplicación web conectada por UID que importa equipamiento y estadísticas en tiempo real, permitiendo edición manual y cálculo de optimización.</p>
+          <div class="tags">
+            <span>Vanilla JS</span>
+            <span>PHP</span>
+            <span>CSS Grid</span>
+            <span>API Integration</span>
+          </div>
+          <button class="btn-detail" data-id="genshin-sim">Inspeccionar Sistema →</button>
+        </article>
+
+        <!-- Proyecto 4: Código Museo -->
+        <article class="project-card" data-category="uiux" data-project="codigo-museo">
+          <div class="scan-line"></div>
+          <div class="project-meta">
+            <span class="project-type">DISEÑO UI/UX</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3>Código Museo</h3>
+          <p>Arquitectura de información, wireframes y prototipado de interfaz web para el Museo Ferroviario de Quinta Normal enfocado en difusión cultural.</p>
+          <div class="tags">
+            <span>UI/UX</span>
+            <span>Wireframes</span>
+            <span>Arquitectura Web</span>
+          </div>
+          <button class="btn-detail" data-id="codigo-museo">Inspeccionar Sistema →</button>
+        </article>
+
+        <!-- Proyecto 5: Kayman Estudio -->
+        <article class="project-card" data-category="uiux" data-project="kayman">
+          <div class="scan-line"></div>
+          <div class="project-meta">
+            <span class="project-type">WORDPRESS & ESTRATEGIA</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3>Kayman Estudio</h3>
+          <p>Auditoría estructural, propuesta de diseño y planificación de desarrollo en WordPress orientada a presencia corporativa y conversión.</p>
+          <div class="tags">
+            <span>WordPress</span>
+            <span>Diseño Web</span>
+            <span>Estructura</span>
+          </div>
+          <button class="btn-detail" data-id="kayman">Inspeccionar Sistema →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Módulo 04: Contacto -->
+    <section id="contacto" class="sys-panel contact-panel">
+      <div class="panel-header">
+        <span class="panel-id">MÓDULO 04 // ENLACE DIRECTO</span>
+        <span class="panel-line"></span>
+      </div>
+      <div class="contact-content">
+        <div>
+          <h3>¿Trabajamos en tu próximo proyecto web?</h3>
+          <p>Disponible para oportunidades laborales en diseño web, desarrollo Front-End, WordPress y proyectos freelance.</p>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/bjndiazespinoza-blip" target="_blank" rel="noopener" class="social-btn">GitHub</a>
+          <a href="#" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener" class="social-btn">Behance</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Inspección de Proyecto -->
+  <div id="project-modal" class="modal-backdrop hidden">
+    <div class="modal-window">
+      <div class="modal-top">
+        <span class="sys-tag">[INSPECCIÓN DE DESPLIEGUE]</span>
+        <button id="close-modal" class="close-btn" aria-label="Cerrar">&times;</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Notificación Flotante Estilo Sistema -->
+  <div id="sys-toast" class="sys-toast hidden">
+    <span class="toast-icon">◈</span>
+    <span id="toast-msg">Notificación del sistema</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
